@@ -1,0 +1,32 @@
+﻿@model Canteen_CaseStudy.Models.User
+
+<h2>add new user</h2>
+
+<form asp-action="Add" method="post">
+    <div>
+        <label>Name</label>
+        <input asp-for="name" />
+    </div>
+    <div>
+        <label>Email</label>
+        <input asp-for="email" />
+    </div>
+
+    <div>
+        <label>password</label>
+        <input asp-for="password" />
+    </div>
+
+    <div>
+        <label>phone</label>
+        <input asp-for="phone" />
+    </div>
+    <div>
+        <select asp-for="role">
+            <option value="Admin">Admin</option>
+            <option value="Customer">Customer</option>
+        </select>
+    </div>
+
+    <button type="submit">Add</button>
+</form>

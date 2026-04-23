@@ -1,0 +1,30 @@
+﻿@model Canteen_CaseStudy.Models.User
+
+<h2>update user</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="userid" />
+    <div>
+        <label>Name</label>
+        <input asp-for="name" />
+    </div>
+    <div>
+        <label>Email</label>
+        <input asp-for="email" />
+    </div>
+
+    <div>
+        <label>password</label>
+        <input asp-for="password" />
+    </div>
+
+    <div>
+        <label>phone</label>
+        <input asp-for="phone" />
+    </div>
+    <div>
+        <label>Role</label>
+        <input asp-for="role" />
+    </div>
+    <button type="submit">Update</button>
+</form>

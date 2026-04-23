@@ -1,0 +1,37 @@
+﻿@model List<Canteen_CaseStudy.Models.User>
+
+<h2>User</h2>
+
+<a href="/User/Add">Add New User</a>
+
+<table class="table" border="1">
+
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Role</th>
+        <th>Actions</th>
+    </tr>
+
+
+    @foreach (var i in Model)
+    {
+        <tr>
+            <td>@i.userid</td>
+            <td>@i.name</td>
+            <td>@i.email</td>
+            <td>@i.phone</td>
+            <td>@i.role</td>
+            <td>
+                <a href="/User/Delete/@i.userid">Delete</a>
+                <a href="/User/Update/@i.userid">Update</a>
+
+            </td>
+        </tr>
+    }
+
+</table>
+
+

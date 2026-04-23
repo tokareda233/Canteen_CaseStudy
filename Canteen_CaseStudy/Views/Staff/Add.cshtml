@@ -1,0 +1,35 @@
+﻿@model Canteen_CaseStudy.ViewModels.StaffVm
+
+<form asp-action="Add" method="post">
+
+    <div>
+        <label>Name</label>
+        <input asp-for="name" />
+
+    </div>
+
+    <div>
+        <label>jobTitle</label>
+        <input asp-for="jobTitle" />
+
+    </div>
+
+    <div>
+        <label>phone</label>
+        <input asp-for="phone" />
+    </div>
+    <div>
+        <select asp-for="status">
+            <option value="Busy">Busy</option>
+            <option value="Avaliable">Avaliable</option>
+        </select>
+    </div>
+    <select asp-for="userid">
+        @foreach (var i in Model.users)
+        {
+            <option value="@i.userid">@i.name</option>
+        }
+    </select>
+    
+    <button type="submit">Add</button>
+</form>
